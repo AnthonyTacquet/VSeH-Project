@@ -1,0 +1,22 @@
+## LOG: 2026-05-18 14:03:30.114136898 +02:00 ##
+Uninitialized Variables:
+ - Variable 'input1' at test.c:34-34: char input1[100], input2[100];
+ - Variable 'input2' at test.c:34-34: char input1[100], input2[100];
+ - Variable 'input3' at test.c:35-35: char input3[100];
+ - Variable 'formatted' at test.c:36-36: char formatted[150], direct_formatted[150] = {0};
+ - Variable 'result2' at test.c:37-37: int result1 = 0, result2, direct_result1 = 1, direct_result2;
+ - Variable 'direct_result2' at test.c:37-37: int result1 = 0, result2, direct_result1 = 1, direct_result2;
+ - Variable 'i' at test.c:38-38: int i, counter = 0;
+ - Variable 'integer' at test.c:74-74: int integer;
+ - Variable 'loop_input' at test.c:85-85: char loop_input[50];
+Unsafe Function Calls:
+ - sprintf
+   - test.c:68-68
+ - atoi
+   - test.c:63-63
+   - test.c:65-65
+   - test.c:89-89
+ - gets
+   - test.c:60-60
+   - test.c:88-88
+

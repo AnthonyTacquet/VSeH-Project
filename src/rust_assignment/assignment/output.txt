@@ -1,0 +1,853 @@
+filename: test.c
+TranslationUnit
+    ExternalDeclaration
+        Declaration
+            DeclarationSpecifier
+                TypeSpecifier Int
+            InitDeclarator
+                Declarator
+                    DeclaratorKind
+                        Identifier "printf"
+                    DerivedDeclarator
+                        FunctionDeclarator
+                            ParameterDeclaration
+                                DeclarationSpecifier
+                                    TypeQualifier Const
+                                DeclarationSpecifier
+                                    TypeSpecifier Char
+                                Declarator
+                                    DeclaratorKind
+                                        Identifier "format"
+                                    DerivedDeclarator Pointer
+                                        PointerQualifier
+                                            TypeQualifier Restrict
+                            Ellipsis Some
+    ExternalDeclaration
+        Declaration
+            DeclarationSpecifier
+                TypeSpecifier Char
+            InitDeclarator
+                Declarator
+                    DeclaratorKind
+                        Identifier "gets"
+                    DerivedDeclarator Pointer
+                    DerivedDeclarator
+                        FunctionDeclarator
+                            ParameterDeclaration
+                                DeclarationSpecifier
+                                    TypeSpecifier Char
+                                Declarator
+                                    DeclaratorKind
+                                        Identifier "s"
+                                    DerivedDeclarator Pointer
+                            Ellipsis None
+    ExternalDeclaration
+        Declaration
+            DeclarationSpecifier
+                TypeSpecifier Int
+            InitDeclarator
+                Declarator
+                    DeclaratorKind
+                        Identifier "sprintf"
+                    DerivedDeclarator
+                        FunctionDeclarator
+                            ParameterDeclaration
+                                DeclarationSpecifier
+                                    TypeSpecifier Char
+                                Declarator
+                                    DeclaratorKind
+                                        Identifier "s"
+                                    DerivedDeclarator Pointer
+                                        PointerQualifier
+                                            TypeQualifier Restrict
+                            ParameterDeclaration
+                                DeclarationSpecifier
+                                    TypeQualifier Const
+                                DeclarationSpecifier
+                                    TypeSpecifier Char
+                                Declarator
+                                    DeclaratorKind
+                                        Identifier "format"
+                                    DerivedDeclarator Pointer
+                                        PointerQualifier
+                                            TypeQualifier Restrict
+                            Ellipsis Some
+    ExternalDeclaration
+        Declaration
+            DeclarationSpecifier
+                TypeSpecifier Int
+            InitDeclarator
+                Declarator
+                    DeclaratorKind
+                        Identifier "atoi"
+                    DerivedDeclarator
+                        FunctionDeclarator
+                            ParameterDeclaration
+                                DeclarationSpecifier
+                                    TypeQualifier Const
+                                DeclarationSpecifier
+                                    TypeSpecifier Char
+                                Declarator
+                                    DeclaratorKind
+                                        Identifier "nptr"
+                                    DerivedDeclarator Pointer
+                            Ellipsis None
+    ExternalDeclaration
+        FunctionDefinition
+            DeclarationSpecifier
+                TypeSpecifier Void
+            Declarator
+                DeclaratorKind
+                    Identifier "read_input"
+                DerivedDeclarator
+                    FunctionDeclarator
+                        ParameterDeclaration
+                            DeclarationSpecifier
+                                TypeSpecifier Char
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "buffer"
+                                DerivedDeclarator Pointer
+                        ParameterDeclaration
+                            DeclarationSpecifier
+                                TypeSpecifier Int
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "size"
+                        Ellipsis None
+            Statement Compound
+                BlockItem
+                    Declaration
+                        DeclarationSpecifier
+                            TypeSpecifier Int
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "flag"
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "printf"
+                                Expression
+                                    StringLiteral ["\"read_input: Enter a number: \""]
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "gets"
+                                Expression
+                                    Identifier "buffer"
+    ExternalDeclaration
+        FunctionDefinition
+            DeclarationSpecifier
+                TypeSpecifier Void
+            Declarator
+                DeclaratorKind
+                    Identifier "format_message"
+                DerivedDeclarator
+                    FunctionDeclarator
+                        ParameterDeclaration
+                            DeclarationSpecifier
+                                TypeSpecifier Int
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "number"
+                        ParameterDeclaration
+                            DeclarationSpecifier
+                                TypeSpecifier Char
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "message"
+                                DerivedDeclarator Pointer
+                        ParameterDeclaration
+                            DeclarationSpecifier
+                                TypeSpecifier Int
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "message_size"
+                        Ellipsis None
+            Statement Compound
+                BlockItem
+                    Declaration
+                        DeclarationSpecifier
+                            TypeSpecifier Int
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "temp"
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "sprintf"
+                                Expression
+                                    Identifier "message"
+                                Expression
+                                    StringLiteral ["\"Formatted message: %d\""]
+                                Expression
+                                    Identifier "number"
+    ExternalDeclaration
+        FunctionDefinition
+            DeclarationSpecifier
+                TypeSpecifier Int
+            Declarator
+                DeclaratorKind
+                    Identifier "convert_to_int"
+                DerivedDeclarator
+                    FunctionDeclarator
+                        ParameterDeclaration
+                            DeclarationSpecifier
+                                TypeQualifier Const
+                            DeclarationSpecifier
+                                TypeSpecifier Char
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "str"
+                                DerivedDeclarator Pointer
+                        Ellipsis None
+            Statement Compound
+                BlockItem
+                    Declaration
+                        DeclarationSpecifier
+                            TypeSpecifier Int
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "error_code"
+                BlockItem
+                    Statement Return
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "atoi"
+                                Expression
+                                    Identifier "str"
+    ExternalDeclaration
+        FunctionDefinition
+            DeclarationSpecifier
+                TypeSpecifier Int
+            Declarator
+                DeclaratorKind
+                    Identifier "main"
+                DerivedDeclarator KRFunction
+            Statement Compound
+                BlockItem
+                    Declaration
+                        DeclarationSpecifier
+                            TypeSpecifier Char
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "input1"
+                                DerivedDeclarator
+                                    ArrayDeclarator
+                                        ArraySize VariableExpression
+                                            Expression
+                                                Constant
+                                                    Integer "100"
+                                                        IntegerBase Decimal
+                                                        IntegerSuffix false false
+                                                            IntegerSize Int
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "input2"
+                                DerivedDeclarator
+                                    ArrayDeclarator
+                                        ArraySize VariableExpression
+                                            Expression
+                                                Constant
+                                                    Integer "100"
+                                                        IntegerBase Decimal
+                                                        IntegerSuffix false false
+                                                            IntegerSize Int
+                BlockItem
+                    Declaration
+                        DeclarationSpecifier
+                            TypeSpecifier Char
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "input3"
+                                DerivedDeclarator
+                                    ArrayDeclarator
+                                        ArraySize VariableExpression
+                                            Expression
+                                                Constant
+                                                    Integer "100"
+                                                        IntegerBase Decimal
+                                                        IntegerSuffix false false
+                                                            IntegerSize Int
+                BlockItem
+                    Declaration
+                        DeclarationSpecifier
+                            TypeSpecifier Char
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "formatted"
+                                DerivedDeclarator
+                                    ArrayDeclarator
+                                        ArraySize VariableExpression
+                                            Expression
+                                                Constant
+                                                    Integer "150"
+                                                        IntegerBase Decimal
+                                                        IntegerSuffix false false
+                                                            IntegerSize Int
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "direct_formatted"
+                                DerivedDeclarator
+                                    ArrayDeclarator
+                                        ArraySize VariableExpression
+                                            Expression
+                                                Constant
+                                                    Integer "150"
+                                                        IntegerBase Decimal
+                                                        IntegerSuffix false false
+                                                            IntegerSize Int
+                            Initializer
+                                InitializerListItem
+                                    Initializer
+                                        Expression
+                                            Constant
+                                                Integer "0"
+                                                    IntegerBase Decimal
+                                                    IntegerSuffix false false
+                                                        IntegerSize Int
+                BlockItem
+                    Declaration
+                        DeclarationSpecifier
+                            TypeSpecifier Int
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "result1"
+                            Initializer
+                                Expression
+                                    Constant
+                                        Integer "0"
+                                            IntegerBase Decimal
+                                            IntegerSuffix false false
+                                                IntegerSize Int
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "result2"
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "direct_result1"
+                            Initializer
+                                Expression
+                                    Constant
+                                        Integer "1"
+                                            IntegerBase Decimal
+                                            IntegerSuffix false false
+                                                IntegerSize Int
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "direct_result2"
+                BlockItem
+                    Declaration
+                        DeclarationSpecifier
+                            TypeSpecifier Int
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "i"
+                        InitDeclarator
+                            Declarator
+                                DeclaratorKind
+                                    Identifier "counter"
+                            Initializer
+                                Expression
+                                    Constant
+                                        Integer "0"
+                                            IntegerBase Decimal
+                                            IntegerSuffix false false
+                                                IntegerSize Int
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "read_input"
+                                Expression
+                                    Identifier "input1"
+                                Expression
+                                    SizeOfVal
+                                        Expression
+                                            Identifier "input1"
+                BlockItem
+                    Statement
+                        Expression
+                            BinaryOperatorExpression
+                                Expression
+                                    Identifier "result1"
+                                Expression
+                                    CallExpression
+                                        Expression
+                                            Identifier "convert_to_int"
+                                        Expression
+                                            Identifier "input1"
+                                BinaryOperator Assign
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "read_input"
+                                Expression
+                                    Identifier "input2"
+                                Expression
+                                    SizeOfVal
+                                        Expression
+                                            Identifier "input2"
+                BlockItem
+                    Statement
+                        Expression
+                            BinaryOperatorExpression
+                                Expression
+                                    Identifier "result2"
+                                Expression
+                                    CallExpression
+                                        Expression
+                                            Identifier "convert_to_int"
+                                        Expression
+                                            Identifier "input2"
+                                BinaryOperator Assign
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "format_message"
+                                Expression
+                                    Identifier "result1"
+                                Expression
+                                    Identifier "formatted"
+                                Expression
+                                    SizeOfVal
+                                        Expression
+                                            Identifier "formatted"
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "printf"
+                                Expression
+                                    StringLiteral ["\"%s\\n\""]
+                                Expression
+                                    Identifier "formatted"
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "printf"
+                                Expression
+                                    StringLiteral ["\"main direct gets: Enter another number: \""]
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "gets"
+                                Expression
+                                    Identifier "input3"
+                BlockItem
+                    Statement
+                        Expression
+                            BinaryOperatorExpression
+                                Expression
+                                    Identifier "direct_result1"
+                                Expression
+                                    CallExpression
+                                        Expression
+                                            Identifier "atoi"
+                                        Expression
+                                            Identifier "input3"
+                                BinaryOperator Assign
+                BlockItem
+                    Statement
+                        Expression
+                            BinaryOperatorExpression
+                                Expression
+                                    Identifier "direct_result2"
+                                Expression
+                                    CallExpression
+                                        Expression
+                                            Identifier "atoi"
+                                        Expression
+                                            Identifier "input1"
+                                BinaryOperator Assign
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "sprintf"
+                                Expression
+                                    Identifier "direct_formatted"
+                                Expression
+                                    StringLiteral ["\"Direct sprintf: %d\""]
+                                Expression
+                                    Identifier "direct_result1"
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "printf"
+                                Expression
+                                    StringLiteral ["\"%s\\n\""]
+                                Expression
+                                    Identifier "direct_formatted"
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "printf"
+                                Expression
+                                    StringLiteral ["\"For-loop demonstration:\\n\""]
+                BlockItem
+                    Statement
+                        ForStatement
+                            ForInitializer
+                                Expression
+                                    BinaryOperatorExpression
+                                        Expression
+                                            Identifier "i"
+                                        Expression
+                                            Constant
+                                                Integer "0"
+                                                    IntegerBase Decimal
+                                                    IntegerSuffix false false
+                                                        IntegerSize Int
+                                        BinaryOperator Assign
+                            Expression
+                                BinaryOperatorExpression
+                                    Expression
+                                        Identifier "i"
+                                    Expression
+                                        Constant
+                                            Integer "5"
+                                                IntegerBase Decimal
+                                                IntegerSuffix false false
+                                                    IntegerSize Int
+                                    BinaryOperator Less
+                            Expression
+                                UnaryOperatorExpression
+                                    Expression
+                                        Identifier "i"
+                                    UnaryOperator PostIncrement
+                            Statement Compound
+                                BlockItem
+                                    Declaration
+                                        DeclarationSpecifier
+                                            TypeSpecifier Int
+                                        InitDeclarator
+                                            Declarator
+                                                DeclaratorKind
+                                                    Identifier "integer"
+                                BlockItem
+                                    Statement
+                                        IfStatement
+                                            Expression
+                                                BinaryOperatorExpression
+                                                    Expression
+                                                        BinaryOperatorExpression
+                                                            Expression
+                                                                Identifier "i"
+                                                            Expression
+                                                                Constant
+                                                                    Integer "2"
+                                                                        IntegerBase Decimal
+                                                                        IntegerSuffix false false
+                                                                            IntegerSize Int
+                                                            BinaryOperator Modulo
+                                                    Expression
+                                                        Constant
+                                                            Integer "0"
+                                                                IntegerBase Decimal
+                                                                IntegerSuffix false false
+                                                                    IntegerSize Int
+                                                    BinaryOperator Equals
+                                            Statement Compound
+                                                BlockItem
+                                                    Statement
+                                                        Expression
+                                                            CallExpression
+                                                                Expression
+                                                                    Identifier "printf"
+                                                                Expression
+                                                                    StringLiteral ["\"i = %d is even\\n\""]
+                                                                Expression
+                                                                    Identifier "i"
+                                            Statement Compound
+                                                BlockItem
+                                                    Statement
+                                                        Expression
+                                                            CallExpression
+                                                                Expression
+                                                                    Identifier "printf"
+                                                                Expression
+                                                                    StringLiteral ["\"i = %d is odd\\n\""]
+                                                                Expression
+                                                                    Identifier "i"
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "printf"
+                                Expression
+                                    StringLiteral ["\"While-loop demonstration (enter numbers until 0 is entered):\\n\""]
+                BlockItem
+                    Statement
+                        WhileStatement
+                            Expression
+                                Constant
+                                    Integer "1"
+                                        IntegerBase Decimal
+                                        IntegerSuffix false false
+                                            IntegerSize Int
+                            Statement Compound
+                                BlockItem
+                                    Declaration
+                                        DeclarationSpecifier
+                                            TypeSpecifier Char
+                                        InitDeclarator
+                                            Declarator
+                                                DeclaratorKind
+                                                    Identifier "loop_input"
+                                                DerivedDeclarator
+                                                    ArrayDeclarator
+                                                        ArraySize VariableExpression
+                                                            Expression
+                                                                Constant
+                                                                    Integer "50"
+                                                                        IntegerBase Decimal
+                                                                        IntegerSuffix false false
+                                                                            IntegerSize Int
+                                BlockItem
+                                    Declaration
+                                        DeclarationSpecifier
+                                            TypeSpecifier Int
+                                        InitDeclarator
+                                            Declarator
+                                                DeclaratorKind
+                                                    Identifier "loop_result"
+                                            Initializer
+                                                Expression
+                                                    Constant
+                                                        Integer "0"
+                                                            IntegerBase Decimal
+                                                            IntegerSuffix false false
+                                                                IntegerSize Int
+                                BlockItem
+                                    Statement
+                                        Expression
+                                            CallExpression
+                                                Expression
+                                                    Identifier "printf"
+                                                Expression
+                                                    StringLiteral ["\"Enter a number (0 to exit): \""]
+                                BlockItem
+                                    Statement
+                                        Expression
+                                            CallExpression
+                                                Expression
+                                                    Identifier "gets"
+                                                Expression
+                                                    Identifier "loop_input"
+                                BlockItem
+                                    Statement
+                                        Expression
+                                            BinaryOperatorExpression
+                                                Expression
+                                                    Identifier "loop_result"
+                                                Expression
+                                                    CallExpression
+                                                        Expression
+                                                            Identifier "atoi"
+                                                        Expression
+                                                            Identifier "loop_input"
+                                                BinaryOperator Assign
+                                BlockItem
+                                    Statement
+                                        IfStatement
+                                            Expression
+                                                BinaryOperatorExpression
+                                                    Expression
+                                                        Identifier "loop_result"
+                                                    Expression
+                                                        Constant
+                                                            Integer "0"
+                                                                IntegerBase Decimal
+                                                                IntegerSuffix false false
+                                                                    IntegerSize Int
+                                                    BinaryOperator Equals
+                                            Statement Compound
+                                                BlockItem
+                                                    Statement
+                                                        Expression
+                                                            CallExpression
+                                                                Expression
+                                                                    Identifier "printf"
+                                                                Expression
+                                                                    StringLiteral ["\"Zero entered, exiting loop.\\n\""]
+                                                BlockItem
+                                                    Statement Break
+                                            Statement Compound
+                                                BlockItem
+                                                    Statement
+                                                        Expression
+                                                            CallExpression
+                                                                Expression
+                                                                    Identifier "printf"
+                                                                Expression
+                                                                    StringLiteral ["\"Number entered: %d\\n\""]
+                                                                Expression
+                                                                    Identifier "loop_result"
+                                                BlockItem
+                                                    Statement
+                                                        Expression
+                                                            UnaryOperatorExpression
+                                                                Expression
+                                                                    Identifier "counter"
+                                                                UnaryOperator PostIncrement
+                BlockItem
+                    Statement
+                        Expression
+                            CallExpression
+                                Expression
+                                    Identifier "printf"
+                                Expression
+                                    StringLiteral ["\"Total non-zero numbers entered: %d\\n\""]
+                                Expression
+                                    Identifier "counter"
+                BlockItem
+                    Statement
+                        IfStatement
+                            Expression
+                                BinaryOperatorExpression
+                                    Expression
+                                        Identifier "direct_result2"
+                                    Expression
+                                        Identifier "result2"
+                                    BinaryOperator Greater
+                            Statement Compound
+                                BlockItem
+                                    Statement
+                                        Expression
+                                            CallExpression
+                                                Expression
+                                                    Identifier "printf"
+                                                Expression
+                                                    StringLiteral ["\"Direct atoi result from input1 (%d) is greater than helper atoi result from input2 (%d).\\n\""]
+                                                Expression
+                                                    Identifier "direct_result2"
+                                                Expression
+                                                    Identifier "result2"
+                            Statement
+                                IfStatement
+                                    Expression
+                                        BinaryOperatorExpression
+                                            Expression
+                                                Identifier "direct_result2"
+                                            Expression
+                                                Identifier "result2"
+                                            BinaryOperator Less
+                                    Statement Compound
+                                        BlockItem
+                                            Statement
+                                                Expression
+                                                    CallExpression
+                                                        Expression
+                                                            Identifier "printf"
+                                                        Expression
+                                                            StringLiteral ["\"Direct atoi result from input1 (%d) is less than helper atoi result from input2 (%d).\\n\""]
+                                                        Expression
+                                                            Identifier "direct_result2"
+                                                        Expression
+                                                            Identifier "result2"
+                                    Statement Compound
+                                        BlockItem
+                                            Statement
+                                                Expression
+                                                    CallExpression
+                                                        Expression
+                                                            Identifier "printf"
+                                                        Expression
+                                                            StringLiteral ["\"Both values from atoi are equal: %d\\n\""]
+                                                        Expression
+                                                            Identifier "direct_result2"
+                BlockItem
+                    Statement Return
+                        Expression
+                            Constant
+                                Integer "0"
+                                    IntegerBase Decimal
+                                    IntegerSuffix false false
+                                        IntegerSize Int
+
+Defined functions in test.c:
+- read_input
+- format_message
+- convert_to_int
+- main
+Security Issues: 
+Uninitialized Variables:
+ - Variable 'input1' at test.c:34-34: char input1[100], input2[100];
+ - Variable 'input2' at test.c:34-34: char input1[100], input2[100];
+ - Variable 'input3' at test.c:35-35: char input3[100];
+ - Variable 'formatted' at test.c:36-36: char formatted[150], direct_formatted[150] = {0};
+ - Variable 'result2' at test.c:37-37: int result1 = 0, result2, direct_result1 = 1, direct_result2;
+ - Variable 'direct_result2' at test.c:37-37: int result1 = 0, result2, direct_result1 = 1, direct_result2;
+ - Variable 'i' at test.c:38-38: int i, counter = 0;
+ - Variable 'integer' at test.c:74-74: int integer;
+ - Variable 'loop_input' at test.c:85-85: char loop_input[50];
+Unsafe Function Calls:
+ - atoi
+   - test.c:63-63
+   - test.c:65-65
+   - test.c:89-89
+ - gets
+   - test.c:60-60
+   - test.c:88-88
+ - sprintf
+   - test.c:68-68
+
+Gathered statistics: 
+ - while
+   - test.c:84-98
+ - if
+   - test.c:75-79
+   - test.c:91-97
+   - test.c:103-109
+   - test.c:105-109
+ - for
+   - test.c:73-80
+
+## LOG: 2026-05-18 14:03:30.115879446 +02:00 ##
+ - if
+   - test.c:75-79
+   - test.c:91-97
+   - test.c:103-109
+   - test.c:105-109
+ - while
+   - test.c:84-98
+ - for
+   - test.c:73-80
+

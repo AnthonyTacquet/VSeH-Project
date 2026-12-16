@@ -1,0 +1,10 @@
+/home/antwaan/Documents/School/2IND/Veilige software en hacking/Project/scenario3/test-ftp/target/debug/deps/regex_syntax-40254d3323c3fe48.d: /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/lib.rs /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/literals.rs /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/parser.rs /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/unicode.rs
+
+/home/antwaan/Documents/School/2IND/Veilige software en hacking/Project/scenario3/test-ftp/target/debug/deps/libregex_syntax-40254d3323c3fe48.rlib: /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/lib.rs /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/literals.rs /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/parser.rs /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/unicode.rs
+
+/home/antwaan/Documents/School/2IND/Veilige software en hacking/Project/scenario3/test-ftp/target/debug/deps/libregex_syntax-40254d3323c3fe48.rmeta: /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/lib.rs /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/literals.rs /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/parser.rs /home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/unicode.rs
+
+/home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/lib.rs:
+/home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/literals.rs:
+/home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/parser.rs:
+/home/antwaan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/unicode.rs:

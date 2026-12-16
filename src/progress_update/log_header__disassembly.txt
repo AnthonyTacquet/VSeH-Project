@@ -1,0 +1,208 @@
+# objdump -ds --no-show-raw-insn -M intel --section=.text  --section=.rodata --disassemble=log_header ./server_sc1
+
+
+./server_sc1:     file format elf64-x86-64
+
+Contents of section .rodata:
+ 404000 01000200 48545450 2f312e31 20343030  ....HTTP/1.1 400
+ 404010 20426164 20526571 75657374 0d0a436f   Bad Request..Co
+ 404020 6e74656e 742d5479 70653a20 74657874  ntent-Type: text
+ 404030 2f706c61 696e0d0a 0d0a3430 30204261  /plain....400 Ba
+ 404040 64205265 71756573 740a0048 5454502f  d Request..HTTP/
+ 404050 312e3120 34303120 556e6175 74686f72  1.1 401 Unauthor
+ 404060 697a6564 0d0a436f 6e74656e 742d5479  ized..Content-Ty
+ 404070 70653a20 74657874 2f706c61 696e0d0a  pe: text/plain..
+ 404080 0d0a3430 3120556e 61757468 6f72697a  ..401 Unauthoriz
+ 404090 65640a00 48545450 2f312e31 20343033  ed..HTTP/1.1 403
+ 4040a0 20466f72 62696464 656e0d0a 436f6e74   Forbidden..Cont
+ 4040b0 656e742d 54797065 3a207465 78742f70  ent-Type: text/p
+ 4040c0 6c61696e 0d0a0d0a 34303320 466f7262  lain....403 Forb
+ 4040d0 69646465 6e0a0048 5454502f 312e3120  idden..HTTP/1.1 
+ 4040e0 34303420 4e6f7420 466f756e 640d0a43  404 Not Found..C
+ 4040f0 6f6e7465 6e742d54 7970653a 20746578  ontent-Type: tex
+ 404100 742f706c 61696e0d 0a0d0a34 3034204e  t/plain....404 N
+ 404110 6f742046 6f756e64 0a004854 54502f31  ot Found..HTTP/1
+ 404120 2e312034 30392043 6f6e666c 6963740d  .1 409 Conflict.
+ 404130 0a436f6e 74656e74 2d547970 653a2074  .Content-Type: t
+ 404140 6578742f 706c6169 6e0d0a0d 0a343039  ext/plain....409
+ 404150 20436f6e 666c6963 740a0048 5454502f   Conflict..HTTP/
+ 404160 312e3120 34313120 4c656e67 74682052  1.1 411 Length R
+ 404170 65717569 7265640d 0a436f6e 74656e74  equired..Content
+ 404180 2d547970 653a2074 6578742f 706c6169  -Type: text/plai
+ 404190 6e0d0a0d 0a343131 204c656e 67746820  n....411 Length 
+ 4041a0 52657175 69726564 0a004854 54502f31  Required..HTTP/1
+ 4041b0 2e312034 31332050 61796c6f 61642054  .1 413 Payload T
+ 4041c0 6f6f204c 61726765 0d0a436f 6e74656e  oo Large..Conten
+ 4041d0 742d5479 70653a20 74657874 2f706c61  t-Type: text/pla
+ 4041e0 696e0d0a 0d0a3431 33205061 796c6f61  in....413 Payloa
+ 4041f0 6420546f 6f204c61 7267650a 00485454  d Too Large..HTT
+ 404200 502f312e 31203431 38204927 6d206120  P/1.1 418 I'm a 
+ 404210 74656170 6f740d0a 436f6e74 656e742d  teapot..Content-
+ 404220 54797065 3a207465 78742f70 6c61696e  Type: text/plain
+ 404230 0d0a0d0a 34313820 49276d20 61207465  ....418 I'm a te
+ 404240 61706f74 0a004854 54502f31 2e312035  apot..HTTP/1.1 5
+ 404250 30302049 6e746572 6e616c20 53657276  00 Internal Serv
+ 404260 65722045 72726f72 0d0a436f 6e74656e  er Error..Conten
+ 404270 742d5479 70653a20 74657874 2f706c61  t-Type: text/pla
+ 404280 696e0d0a 0d0a3530 3020496e 7465726e  in....500 Intern
+ 404290 616c2053 65727665 72204572 726f720a  al Server Error.
+ 4042a0 004a6561 6e6e696e 6500968e d75c09cc  .Jeannine....\..
+ 4042b0 6f0173db cf277556 ee575afb efdead7b  o.s..'uV.WZ....{
+ # == Block of used data in this function ==
+ 4042c0 751a9c91 63047062 a392003d 3d205265  u...c.pb...== Re
+ 4042d0 71756573 74206672 6f6d2025 2d313573  quest from %-15s
+ 4042e0 20617420 66642025 2d313064 0a257300   at fd %-10d.%s.
+ 4042f0 2e2e2f73 65727665 722e6c6f 67002573  ../server.log.%s
+ 404300 0a0a0068 746d0074 6578742f 68746d6c  ...htm.text/html
+ # == End of block ==
+ 404310 00747874 00746578 742f706c 61696e00  .txt.text/plain.
+ 404320 6a706700 696d6167 652f6a70 65670069  jpg.image/jpeg.i
+ 404330 6d616765 2f706e67 00617070 6c696361  mage/png.applica
+ 404340 74696f6e 2f6a736f 6e006170 706c6963  tion/json.applic
+ 404350 6174696f 6e2f7064 66006170 706c6963  ation/pdf.applic
+ 404360 6174696f 6e2f6f63 7465742d 73747265  ation/octet-stre
+ 404370 616d0043 6f6e7465 6e742d4c 656e6774  am.Content-Lengt
+ 404380 683a2000 63726564 656e7469 616c7320  h: .credentials 
+ 404390 213d204e 554c4c00 73657276 65722e63  != NULL.server.c
+ 4043a0 005f426f 6f6c2065 78747261 63745f63  ._Bool extract_c
+ 4043b0 72656465 6e746961 6c732863 6f6e7374  redentials(const
+ 4043c0 20636861 72202a2c 20737472 75637420   char *, struct 
+ 4043d0 63726564 656e7469 616c7320 2a290041  credentials *).A
+ 4043e0 7574686f 72697a61 74696f6e 3a204261  uthorization: Ba
+ 4043f0 73696320 00706173 7377645f 73686132  sic .passwd_sha2
+ 404400 35365f6c 656e203d 3d205348 41323536  56_len == SHA256
+ 404410 5f4c454e 00417574 68656e74 69636174  _LEN.Authenticat
+ 404420 696f6e20 61747465 6d707420 666f7220  ion attempt for 
+ 404430 75736572 3a200020 48545450 2f002532  user: . HTTP/.%2
+ 404440 78002e00 48545450 2f312e31 20323030  x...HTTP/1.1 200
+ 404450 204f4b0d 0a436f6e 74656e74 2d547970   OK..Content-Typ
+ 404460 653a2025 730d0a43 6f6e7465 6e742d4c  e: %s..Content-L
+ 404470 656e6774 683a2025 6c750d0a 0d0a0046  ength: %lu.....F
+ 404480 696c6520 25732069 73207265 61640a00  ile %s is read..
+ 404490 48545450 2f312e31 20323030 204f4b0d  HTTP/1.1 200 OK.
+ 4044a0 0a0d0a00 41707065 6e646564 20746f20  ....Appended to 
+ 4044b0 66696c65 2025730a 00437265 61746564  file %s..Created
+ 4044c0 2066696c 65202573 0a004745 54202f00   file %s..GET /.
+ 4044d0 504f5354 202f0050 5554202f 00536572  POST /.PUT /.Ser
+ 4044e0 76657220 7069643a 20256c64 0a007270  ver pid: %ld..rp
+ 4044f0 77202626 20657077 00696e74 206d6169  w && epw.int mai
+ 404500 6e28696e 742c2063 68617220 2a2a2900  n(int, char **).
+ 404510 5265616c 20554944 3a202564 20282573  Real UID: %d (%s
+ 404520 292c2065 66666563 74697665 20554944  ), effective UID
+ 404530 3a202564 20282573 290a0063 68646972  : %d (%s)..chdir
+ 404540 20746f20 2e2f7365 72766572 5f646174   to ./server_dat
+ 404550 6100736f 636b6574 20637265 6174696f  a.socket creatio
+ 404560 6e006269 6e642074 6f20706f 72742025  n.bind to port %
+ 404570 643a2025 730a006c 69737465 6e005365  d: %s..listen.Se
+ 404580 72766572 206c6973 74656e69 6e67206f  rver listening o
+ 404590 6e20706f 72742025 640a0061 63636570  n port %d..accep
+ 4045a0 74000000 20000000                    t... ...        
+
+Disassembly of section .text:
+
+# ... log_header(?char*? arg1, ?int? * arg2)
+0000000000402710 <log_header>:
+# == prologue & preparation ==
+  402710:	push   rbp					# Push the caller base pointer onto the stack
+  402711:	mov    rbp,rsp					# Move the stack pointer value into the base pointer register, this sets the base pointer for this function
+  402714:	push   r15					# This function (callee) uses several registers, push the used registers onto the stack to prevent loss of data: 
+  402716:	push   r14					# 	=>r15, r14, rbx
+  402718:	push   rbx
+  402719:	sub    rsp,0x828				# Allocate space for the stack variables, part of this initialisation for the stack frame: 0x828 is 2088
+  402720:	mov    rbx,rdx					# Copies the last arg value into register rbx (arg2?)
+  402723:	mov    r14,rdi					# Copies the second to last arg value into register r14 (arg1?)
+  402726:	mov    DWORD PTR [rbp-0x1c],0x10		# Moves the value 0x10 or 16 into the memory location of where rbp - 0x1c with tbp pointing to -0x0, this results 
+  								# in the value 16 being put in -0x1c this is have of a memory location since we used DWORD and this is the second 
+  								# halve of the memory since we used 0x1c which is in between 0x10 and 0x18, DWORD is 4 bytes or 32 bit, prob int type
+
+# == call instruction to _get_socked_name_ ==	
+  40272d:	mov    edi,DWORD PTR [rdx]			# First arg, rdx is 64 bit register while EDI is only 32 bit register, a Double Word is 32 bit, RDX is a pointer to a  
+  								# memory location of where 32 bit is stored, this value is copied to register edi, since rdx is an argument we can 
+  								# assume it's a pointer argument (note writing to edi zero extends RDI)
+  								# RDI: 0 0 0 0 B3 B2 B1 B0
+  40272f:	lea    rsi,[rbp-0x40]				# Second arg, loads effective address of rbp-0x40 and stores it in rsi, since rbp is 0x0, rsi = -0x40
+  402733:	lea    rdx,[rbp-0x1c]				# Third arg, loads effective address of rbp-0x10 and stores it in rdx (rdx stands for data register), rdx = -0x1c =
+  								# value(16)
+  402737:	call   4022d0 <getsockname@plt>			# Calls the get socked name function and returns to the next instruction, return value in eax
+  								# int getsockname(int sockfd, struct sockaddr *restrict addr, socklen_t *restrict addrlen);
+  40273c:	test   eax,eax					# Bitwise logical AND, sets the SF, ZF, and PF status flags according to the result
+  								# if eax == 0 zero flag ZF = 1, if eax != 0, ZF = 0
+  40273e:	jne    4027cf <log_header+0xbf>			# Branching call, jump if the ZF == 0, meaning jump if eax != 0, or jump if the result returned from the function call
+  								# get_sock_name is not 0, log_header + 0xbf is 402710 + bf = 4027cf
+
+# == call instruction to inet_ntop (inet_ntop - convert IPv4 and IPv6 addresses from binary to text form) ==
+  402744:	lea    rsi,[rbp-0x3c]				# Second arg, address -0x3c stored in rsi, because rbp is -0x0
+  402748:	lea    rdx,[rbp-0x30]				# Third arg, address -0x30 stored in rdx, because rbp is -0x0
+  40274c:	mov    edi,0x2					# First arg, set destination argument for edi, to 2
+  402751:	mov    ecx,0x10					# Fourth arg, counter register set value ecx, initialised to 16
+  402756:	call   402430 <inet_ntop@plt>			# Call the function inet_ntop
+  								# const char *inet_ntop(int af, const void * src, char * dst, socklen_t size);
+  40275b:	test   rax,rax					# Test rax, rax is 64 bit, if rax == 0, ZF = 1 else ZF = 0
+  40275e:	je     4027cf <log_header+0xbf>			# Jump if ZF != 0 meaning jump if rax == 0
+
+# == call instruction to mem_set ==
+  402760:	lea    r15,[rbp-0x840]				# rbp-0x840 is and address outside the stack frame of log_header, this address -0x840 is stored in r15, r15 is a pointer
+  402767:	mov    edx,0x800				# Third arg rdx contains the 'count' variable, 0x800 this equals 2048 decimal
+  40276c:	mov    rdi,r15					# First arg rdi contains the 'dest' (destination) pointer, this is pointer contained in r15 which equals -0x840
+  40276f:	xor    esi,esi					# Second arg rsi contains the 'ch' (fill byte) integer variable, xors esi, esi sets the value of esi to zero 0, AL must
+  								# contain the number of XMM registers used to pass floating-point arguments, xor eax,eax sets EAX to zero and also AL to
+  								# zero since no floating point arguments are parsed
+  								# eax sets EAX to zero and also AL to zero since no floating point arguments are parsed
+  402771:	call   402060 <memset@plt>			# Calls void* memset( void* dest, int ch, std::size_t count );
+
+# == call instruction to sprintf (function takes arguments and creates string format from it) ==
+  402776:	mov    ecx,DWORD PTR [rbx]			# Fourth arg is rcx, rbx points to a memory location, ecx is 4 byte register, DWORD takes 0 0 0 0 B3 B2 B1 B0, 
+  								# these four bytes from the memory location that rbx points to and copies it to ecx, rbx should be a number 32 bit, so
+  								# probably an int (32 bit since DWORD is used) and, rbx points to memory containing int and rbx was copied as argument
+  								# from log_header, so the second argument for log_header is int * probably
+  402778:	lea    rdx,[rbp-0x30]				# Third arg is rdx, rdx contains a pointer to -0x30 since rbp is 0x0, a string is stored in 0x30 (char *), determined from
+  								# the arguements used in sprintf
+  40277c:	mov    esi,0x4042cb				# Second args, stores address in rsi, of sprintf function, this is contains the format, in this case in .rodata  
+  								# section memory location 0x4042cb, and contains: Request from %-15s at fd %-10d.%s => %s %d %s
+  								# important, looking for 00 in hex code, this indicates the end of the string
+  402781:	mov    rdi,r15					# First arg, moves address from r15 being 0x840 in rdx, this is a pointer to the buffer where
+  								# the string will be stored
+  402784:	mov    r8,r14					# Fifth arg is r8, looking at the format string, one arg is used for %s, this is a string type, we can assume a pointer
+  								# to a char array is used char*, we can fill in this type in our log_header argument since this argument was copied into 
+  								# r14
+  402787:	xor    eax,eax					# Again sets eax to zero 0, and AL to zero, explanation the same as before
+  402789:	call   402260 <sprintf@plt>			# int sprintf( char* restrict buffer, const char* restrict format, %s, %d, %s);
+
+# == call instruction to puts (prints a string to the output stdout) ==
+  40278e:	mov    rdi,r15					# First arg for puts, rdi contains the value of r15 now, being 0x840 (string buffer pointer) (char*)
+  402791:	call   4020b0 <puts@plt>			# int puts( const char* str );
+
+# == call instruction to fopen (file opening function) ==
+  402796:	mov    edi,0x4042f0				# First arg is rdi, from .rodata section this contains: ../server.log
+  40279b:	mov    esi,0x404550				# Second arg is rsi, from .rodata section this contains: a
+  								# since this is the mode character, a stand for 'append'
+  4027a0:	call   402160 <fopen@plt>			# std::FILE* fopen( const char* filename, const char* mode );
+  4027a5:	test   rax,rax					# ZF = 1 if rax == 0, ZF = 0 if rax != 0, rax is a pointer to open file location, if this is 0 means that opening file
+  								# failed
+  4027a8:	je     4027cf <log_header+0xbf>			# Branching instruction, jump to end if ZF = 1 or rax == 0 or if opening the file failed, close program?
+  4027aa:	mov    r14,rax					# r14 contains same pointer as rax which points to open file location
+  
+# == call instruction to fprintf ==
+  4027ad:	lea    rdx,[rbp-0x840]				# Third arg, rdx contains -0x840 this is the location of the string buffer (char *)
+  4027b4:	mov    esi,0x4042fe				# Second arg, esi contains the format, from .rodata section: %s..
+  4027b9:	mov    rdi,rax					# First arg contains the open file pointer, saved in rax from when file was opened
+  4027bc:	xor    eax,eax					# Sets eax to 0 and also AL to 0, again meaning no floating points are being parsed
+  4027be:	call   402400 <fprintf@plt>			# int fprintf( FILE* restrict stream, const char* restrict format, ... );
+  
+# == call instruction to fclose ==
+  4027c3:	mov    rdi,r14					# First arg, r14 contains the pointer to the open file (4027aa)
+  4027c6:	call   4023c0 <fclose@plt>			# int fclose( FILE* stream );
+  4027cb:	mov    eax,DWORD PTR [rbx]			# eax is 4 byte register, DWORD is 4 byte, rbx is 8 byte, rbx contained an integer, now eax contains the second argument
+  								# (int) to where rbx was pointing to 
+  4027cd:	jmp    4027d4 <log_header+0xc4>			# log_header + 0xc4 is 402710 + c4 = 4027d4, jumps to epilogue
+
+# == <log_header+0xbf>
+  4027cf:	mov    eax,0xffffffff				# sets eax to MAX_INT value or is it -1? Depends if signed or unsigned representation
+  
+# == epilogue or <log_header+0xc4> ==
+  4027d4:	add    rsp,0x828				# Release the stack area with all stack 
+  4027db:	pop    rbx					# Restore the old values of the callee saved regs
+  4027dc:	pop    r14
+  4027de:	pop    r15
+  4027e0:	pop    rbp					# Restore callers base pointer
+  4027e1:	ret						# Return to caller, return value is contained in eax, this is eather 0xffffffff or integer same value as pointed to in arg

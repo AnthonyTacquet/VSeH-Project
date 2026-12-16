@@ -1,0 +1,127 @@
+\documentclass[tikz,border=5mm]{standalone}
+\usetikzlibrary{arrows.meta, positioning, calc}
+\usetikzlibrary{decorations.pathreplacing}
+\usetikzlibrary{calc}
+
+\begin{document}
+
+	
+	\begin{tikzpicture}[
+		stack/.style={rectangle, draw, minimum width=8cm, minimum height=0.8cm, align=center},
+		reg/.style={stack, fill=blue!10},
+		arg/.style={stack, fill=green!10},
+		struct/.style={stack, fill=orange!20},
+		var/.style={stack, fill=red!20},
+		offset/.style={font=\small\ttfamily},
+		arrow/.style={-Stealth, thick}
+		]
+		
+		\node[font=\Large\sffamily\bfseries, align=center] (title) at (0, 2) {Stack Layout:\\log\_header};
+		
+		% --- Stack Cells (Top to Bottom) ---
+		\node[stack] (ret) {return address};
+		\node[arg, below=0pt of ret] (crbp) {caller's rbp};
+		\node[reg, below=0pt of crbp] (r15) {spilled r15};
+		\node[reg, below=0pt of r15] (r14) {spilled r14};
+		\node[reg, below=0pt of r14] (rbx) {spilled rbx};
+
+
+		% --- Split for addrlen
+		\node[arg, minimum height=0.8cm, below=0pt of rbx] (addrlen) {};
+		\draw[dashed] (addrlen.north) -- (addrlen.south);
+		\node at ($(addrlen.west) + (2, 0)$) {addrlen};
+		\node at ($(addrlen.east) - (2, 0)$) {padding};
+		
+		\node[var, below=0pt of addrlen] (space) {end: dst\_address};
+		\node[var, below=0pt of space] (dst) {start: dst\_address};
+		\node[struct, below=0pt of dst] (src) {padding};
+		
+
+		% --- Split for addr
+		\node[struct, minimum height=0.8cm, below=0pt of src] (addr) {};
+		\draw[dashed] (addr.north) -- (addr.south);
+		\draw[dashed] 
+		($(addr.north west)!0.75!(addr.north east)$) -- 
+		($(addr.south west)!0.75!(addr.south east)$);
+		\node at ($(addr.west)!0.25!(addr.east)$) {sin\_addr};
+		\node at ($(addr.west)!0.625!(addr.east)$) {sin\_port\_t};
+		\node at ($(addr.west)!0.875!(addr.east)$) {sin\_family};
+
+		\node[var, below=0pt of addr] (endbuff) {end: buffer};
+		\node[var, below=0pt of endbuff] (space2) {...};
+		\node[var, below=0pt of space2] (startbuff) {start: buffer};
+						
+		% --- Memory Offsets (Left Side) ---
+		\node[offset, left=2pt of crbp.south west] {-0x0};
+		\node[offset, left=2pt of r15.south west] {-0x8};
+		\node[offset, left=2pt of r14.south west] {-0x10};
+		\node[offset, left=2pt of rbx.south west] {-0x18};
+		\node[offset, left=2pt of addrlen.south west] {-0x20};
+		\node[offset, left=2pt of space.south west] {-0x28};
+		\node[offset, left=2pt of dst.south west] {-0x30};
+		\node[offset, left=2pt of src.south west] {-0x38};
+		\node[offset, left=2pt of addr.south west] {-0x40};
+		\node[offset, left=2pt of endbuff.south west] {-0x48};
+		\node[offset, left=2pt of space2.south west] {-0x838};
+		\node[offset, left=2pt of startbuff.south west] {-0x840};
+		
+		% --- Labels and Pointers (Right Side) ---
+		\draw[arrow] ($(crbp.south east) + (0.5,0)$) -- (crbp.south east) node[right=15pt] {rbp};
+		\draw[arrow] ($(startbuff.south east) + (1,0)$) -- ($(startbuff.south east) + (0.4,0)$) node[right=16pt] {rsp};
+
+		\coordinate (midline) at ($(addrlen.north)!0.5!(addrlen.south)$);
+		\draw[->]
+		($(midline) + (0.2,-0.3)$)
+		node[right, font=\small] {\texttt{-0x1c}}
+		-- (midline);
+		
+		\coordinate (midline-addr) at ($(addr.north)!0.5!(addr.south)$);
+		\draw[->]
+		($(midline-addr) + (0.2,-0.3)$)
+		node[right, font=\small] {\texttt{-0x3c}}
+		-- (midline-addr);
+		
+		% --- Direction Arrows (Top Right) ---
+		\begin{scope}[shift={($(ret.north east) + (2, -0.5)$)}]
+			\draw[arrow] (0,0) -- (0,-1) node[midway, left, align=center, font=\tiny] {stack grow\\direction};
+			\node[font=\scriptsize] at (0, 0.2) {high addresses};
+			
+			\draw[arrow] (0.8,-1) -- (0.8,0) node[midway, right, align=center, font=\tiny] {read/write\\direction};
+			\node[font=\scriptsize] at (0.8, -1.2) {low addresses};
+		\end{scope}
+		
+		% --- Vertical Double Sided Arrow ---
+		\draw[Stealth-Stealth, thick] ($(addrlen.west) + (-1.3,0)$) -- ($(startbuff.west) + (-1.3,0)$)
+		node[midway, left, font=\small\ttfamily] {0x828 bytes};
+		
+		% --- Accolade ---
+		\draw[decorate, decoration={brace, amplitude=10pt, raise=5pt}, thick]
+		(dst.south east) -- (addr.south east) 
+		node[midway, right=15pt, align=left] {in\_address: struct sockaddr\_in};
+		
+		% --- Accolade ---
+		\draw[decorate, decoration={brace, amplitude=10pt, raise=5pt}, thick]
+		(addrlen.south east) -- (dst.south east) 
+		node[midway, right=15pt, align=left] {char[16]};
+		
+		% --- Accolade ---
+		\draw[decorate, decoration={brace, amplitude=10pt, raise=5pt}, thick]
+		(addr.south east) -- (startbuff.south east) 
+		node[midway, right=15pt, align=left] {char[2048]};
+		
+		% --- Accolade sin_addr (horizontal, below sin_addr section) ---
+		\draw[decorate, decoration={brace, amplitude=8pt, raise=3pt, mirror}, thick]
+		(addr.south west) -- ($(addr.south west)!0.5!(addr.south east)$)
+		node[midway, below=12pt, font=\small] {sin\_addr: struct in\_addr};
+
+		% --- Header ---
+		\draw[Stealth-Stealth] ($(ret.north west) + (0,0.3)$) -- ($(ret.north east) + (0,0.3)$) 
+		node[midway, above] {8 byte};
+		
+		% --- Header ---
+		\draw[Stealth-Stealth] ($(ret.north west) + (0,0.3)$) -- ($(ret.north east) + (0,0.3)$) 
+		node[midway, above] {8 byte};
+		
+	\end{tikzpicture}
+	
+\end{document}
